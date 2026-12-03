@@ -250,12 +250,6 @@ border-bottom: 1px solid var(--border-color);
 color: var(--text-color);
 }
 
-.donate-form {
-    display: flex;
-    justify-content: center
-    align-items: center;
-}
-
 /* Zebra striping for easy reading */
 .event-table tbody tr:nth-child(even) {
 background-color: #fcf8f8;
