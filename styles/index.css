@@ -250,9 +250,10 @@ border-bottom: 1px solid var(--border-color);
 color: var(--text-color);
 }
 
-.donate-flex-conatiner {
+.donate-form {
     display: flex;
-    gap: 15px;
+    justify-content: center
+    align-items: center;
 }
 
 /* Zebra striping for easy reading */
