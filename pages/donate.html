@@ -1,17 +1,10 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Seniors for the Streets | The Simultaenous Service Solution</title>
-    <link rel="icon" type="image/svg" href="../images/generated-artwork.svg">
-    <link rel="stylesheet" href="../styles/index.css">
-    <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Seniors for the Streets | The Simultaneous Service Solution</title>
-    <link rel="icon" type="image/svg" href="../images/generated-artwork.svg">
+    <link rel="icon" type="image/svg+xml" href="../images/generated-artwork.svg">
     <link rel="stylesheet" href="../styles/index.css">
     <style>
         main.donate-flex-container {
@@ -25,10 +18,16 @@
         }
 
         .donate-form {
+            width: 100%;
             display: flex;
             justify-content: center;
+        }
+
+        betterworld-donation-form {
+            display: block;
             width: 100%;
-            max-width: 450px;
+            max-width: 416px; /* Matches BetterWorld's 400px width + 8px side margins */
+            margin: 0 auto;
         }
 
         .donate-p {
@@ -36,45 +35,44 @@
             width: 100%;
         }
 
+        .donate-p h1 {
+            margin-bottom: 1rem;
+        }
+
         .donate-p p {
             margin-bottom: 16px;
             line-height: 1.6;
         }
     </style>
-    
 </head>
 <body>
     <script type="module" crossorigin src="https://widgets.betterworld.org/latest/widget.js?organization=73ZC7ORG"></script>
     <header>
-        <a href="../index.html" class="logo"><img src="../images/Seniors_for_the_Streets__2_-removebg-preview.png" ></a>
+        <a href="../index.html" class="logo">
+            <img src="../images/Seniors_for_the_Streets__2_-removebg-preview.png" alt="Seniors for the Streets Logo">
+        </a>
         <nav>
-            <a href="../#about">About</a>
-            <a href="../#impact">Impact</a>
-            <a href="donate.html">Donate</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#impact">Impact</a>
+            <a href="donate.html" class="active">Donate</a>
             <a href="contact.html">Contact</a>
         </nav>
     </header>
 
     <main class="donate-flex-container">
         <div class="donate-form">
-          <betterworld-donation-form data-widget-id="W0A091"></betterworld-donation-form>
+            <betterworld-donation-form data-widget-id="W0A091"></betterworld-donation-form>
         </div>
         <div class="donate-p">
             <h1>We appreciate your donations!</h1>
-            <p>
-Seniors for the Streets brings both together. We set up sandwich-making events at senior living communities, giving older adults a meaningful, social way to give back, especially those facing loneliness or health challenges. Every sandwich they make goes to local soup kitchens and food pantries that share them with neighbors experiencing hunger.
-
-Since October 2026, we've held three events in the DMV and made about 250 sandwiches for Shepherd's Table in Silver Spring. Your gift helps us buy bread, sunflower butter, jelly, and packing supplies so we can host more events and feed more neighbors.
-                We value transparency, and in all honesty your graciousness of giving makes a great deal of difference on many people's lives. One dollar equates to about one sandwich for those in need, and one more sandwich to for a community to make and bond over.
-
-Seniors for the Streets is fiscally sponsored by CORE Foundation, EIN 20-5997764. Donations are tax-deductible to the extent permitted by law.</p>
+            <p>Seniors for the Streets brings both together. We set up sandwich-making events at senior living communities, giving older adults a meaningful, social way to give back—especially those facing loneliness or health challenges. Every sandwich they make goes to local soup kitchens and food pantries that share them with neighbors experiencing hunger.</p>
+            <p>Since October 2026, we've held three events in the DMV and made about 250 sandwiches for Shepherd's Table in Silver Spring. Your gift helps us buy bread, sunflower butter, jelly, and packing supplies so we can host more events and feed more neighbors. We value transparency, and your generosity makes a great deal of difference in many people's lives. One dollar equates to about one sandwich for those in need, and one more sandwich for a community to make and bond over.</p>
+            <p>Seniors for the Streets is fiscally sponsored by CORE Foundation, EIN 20-5997764. Donations are tax-deductible to the extent permitted by law.</p>
         </div>
     </main>
 
     <footer>
-        <p>&copy; Seniors for the Streets is fiscally sponsored by CORE Foundation, EIN 20-5997764.</p>
+        <p>&copy; 2026 Seniors for the Streets. Fiscally sponsored by CORE Foundation, EIN 20-5997764.</p>
     </footer>
-
-  
 </body>
 </html>
