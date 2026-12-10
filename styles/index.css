@@ -267,3 +267,16 @@ transition: background-color 0.2s ease;
 text-align: center;
 font-weight: bold;
 }
+.hero-banner {
+    width: 100%;
+    max-width: 2000px;
+    margin: 0 auto; /* Centers the banner on ultra-wide screens */
+    overflow: hidden;
+}
+
+.hero-banner img {
+    width: 100%;
+    height: auto; /* Maintains the 2000x667 aspect ratio automatically */
+    display: block; /* Removes the tiny blank gap under images */
+    object-fit: cover;
+}
